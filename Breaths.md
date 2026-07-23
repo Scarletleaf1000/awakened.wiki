@@ -1,0 +1,1 @@
+Breaths are a magical energy that every entity can posses. Breaths are used for awakenings and passive bonuses from heightenings.
