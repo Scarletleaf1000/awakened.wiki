@@ -10,7 +10,7 @@ Heightenings are thresholds of breaths that grant you access to new awakening co
 | 4           | 100              | Life Sense (The Ability to See Entities Through Walls)                  |
 | 5           | 150              | Immunity to Poison and Wither, Passive Slow Hunger Regen                |
 | 6           | 250              | No Additional Effects                                                   |
-| 7           | 400              | No Additional Effects                                                   |
+| 7           | 400              | Ability to see breaths contained in an item regardless of identity      |
 | 8           | 600              | +4 More Max HP (Total 28)                                               |
 | 9           | 1000             | Ability to Awaken any non-stackable item                                |
 | 10          | 2000             | +4 More Max HP (Total 32), Awakening Commands are not Broadcast in Chat |
