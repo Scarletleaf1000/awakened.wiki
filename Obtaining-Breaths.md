@@ -1,4 +1,4 @@
-##Breath Obtainment
+## Breath Obtainment
 Breaths can be obtained by trading with villagers, killing entities with many breaths, or by finding unkeyed awakened scrap in loot chests. 
 
 ## Trading
